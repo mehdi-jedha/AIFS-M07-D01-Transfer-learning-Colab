@@ -1,0 +1,14 @@
+# Runtime downloads and training outputs
+src/hymenoptera_data.zip
+sft-cordia-support/
+lora-*/
+qlora-*/
+*.safetensors
+checkpoint-*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/

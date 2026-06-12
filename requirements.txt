@@ -1,0 +1,14 @@
+# Pinned versions used across M07 D01 Colab notebooks.
+# PyTorch and torchvision are pre-installed on Google Colab; install locally if needed.
+
+transformers==5.6.0
+datasets==4.8.4
+trl
+accelerate
+huggingface_hub
+peft
+bitsandbytes
+torchao==0.16.0
+matplotlib==3.10.8
+pandas==3.0.2
+seaborn==0.13.2
